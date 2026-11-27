@@ -1,8 +1,51 @@
-# React + Vite
+<div align="center">
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 🪙 CryptoPlace — Live Crypto Tracker
 
-Currently, two official plugins are available:
+**Track live prices, market caps and price history of the top cryptocurrencies in USD, EUR or INR.**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+### [🌐 Live Demo](https://crypto-project-mauve-one.vercel.app)
+
+</div>
+
+---
+
+## 📖 About
+
+A fast React + Vite web app that shows real-time cryptocurrency market data from the CoinGecko API. Users can switch currency, search for a coin, and open a detail page with a historical price chart.
+
+## ✨ Features
+
+- **Live market table** — price, 24h change and market cap for the top coins
+- **Currency switcher** — USD, EUR and INR
+- **Search** any coin instantly
+- **Coin detail page** with an interactive price chart (Google Charts)
+- Global state with React Context
+
+## 🛠️ Tech Stack
+
+**React** · **Vite** · **JavaScript**
+
+## 🚀 Getting Started
+
+```bash
+git clone https://github.com/ismailkhan8585/Crypto-project.git
+cd Crypto-project
+npm install
+npm run dev
+```
+Then open **http://localhost:5173**.
+
+## 👨‍💻 Author
+
+**Ismail Khan** — Full-Stack Developer
+
+[![GitHub](https://img.shields.io/badge/GitHub-ismailkhan8585-181717?style=flat-square&logo=github)](https://github.com/ismailkhan8585)
+
+<div align="center">
+
+⭐ If you like this project, consider giving it a star!
+
+</div>
